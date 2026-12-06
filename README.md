@@ -45,6 +45,7 @@ Hi, I'm Keshav Ashiya, an Engineer from India and currently Head of Engineering 
 
 ### Featured Open Source
 
+- [signet](https://github.com/keshavashiya/signet) — a post-quantum authenticity layer for off-grid mesh networks · Rust
 - [docify](https://github.com/keshavashiya/docify) — local-first research assistant with long-term memory · Python
 - [brain](https://github.com/keshavashiya/brain) — give your AI a hippocampus: a local-first memory OS · Rust
 - [codesage](https://github.com/keshavashiya/codesage) — CLI code-intelligence with RAG · Python
