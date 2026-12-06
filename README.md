@@ -24,7 +24,6 @@
 <h2></h2><br>
 
 [![DevCard](https://github.com/keshavashiya/keshavashiya/actions/workflows/DevCard.yml/badge.svg)](https://github.com/keshavashiya/keshavashiya/actions/workflows/DevCard.yml)
-[![daily.dev Bookmarks](https://github.com/keshavashiya/keshavashiya/actions/workflows/daily.dev-bookmarks.yml/badge.svg)](https://github.com/keshavashiya/keshavashiya/actions/workflows/daily.dev-bookmarks.yml)
 
 👇 Hit in your console or terminal to connect with me.
 
@@ -56,10 +55,3 @@ Hi, I'm Keshav Ashiya, an Engineer from India and currently Head of Engineering 
 
 <a href="https://app.daily.dev/keshavashiya"><img src="https://github.com/keshavashiya/keshavashiya/blob/master/devcard.png?type=wide&r=to7" alt=""/></a>
 
-<!-- daily.dev BOOKMARKS:START -->
-- [No title](https://daily.dev/posts/LckJuVBxA?utm_source=rss&utm_medium=bookmarks&utm_campaign=c8e54637d3ee4126a9c503737169de61)
-- [Top 10 Most-Starred GitHub Repositories of All Time](https://daily.dev/posts/jgft2osqn?utm_source=rss&utm_medium=bookmarks&utm_campaign=c8e54637d3ee4126a9c503737169de61)
-- [GitHub - malachi-hq/malachi: Open source distributed log storage in Elixir, an independent implementation inspired by the public design of LinkedIn&#39;s NorthGuard. Not affiliated with LinkedIn.](https://daily.dev/posts/xr3LgRxK3?utm_source=rss&utm_medium=bookmarks&utm_campaign=c8e54637d3ee4126a9c503737169de61)
-- [I was tired to be forced to use Claude Code if i wanted two agents to communicate natively, so I reverse engineered sendMessage and now my omp agents can talk directly to Claude Code, and my hooks can inject messages into a session!](https://daily.dev/posts/nwbrGM6tb?utm_source=rss&utm_medium=bookmarks&utm_campaign=c8e54637d3ee4126a9c503737169de61)
-- [miniPG: a real Postgres in a single binary, used like sqlite3](https://daily.dev/posts/cpFbaYwt5?utm_source=rss&utm_medium=bookmarks&utm_campaign=c8e54637d3ee4126a9c503737169de61)
-<!-- daily.dev BOOKMARKS:END -->
